@@ -1,0 +1,8 @@
+{
+  "name": "Remix Year of 2027",
+  "description": "An interactive New Year 2027 keepsake card, live countdown, fireworks sky, scratch-off blessing, and WhatsApp share studio for family and friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
